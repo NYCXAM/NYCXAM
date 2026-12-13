@@ -29,6 +29,4 @@ At **WooshPay**, I worked on Java backend services, a dispute notification syste
 
 ## Websites
 
-[Portfolio](https://maxcai.dev/?ref=github)
-[Studyline](https://studyline.maxcai.dev/?ref=github)
-[Steam Review Summarizer](https://steamreviewsummarizer.maxcai.dev/?ref=github)
+[Portfolio](https://maxcai.dev/?ref=github) | [Studyline](https://studyline.maxcai.dev/?ref=github) | [Steam Review Summarizer](https://steamreviewsummarizer.maxcai.dev/?ref=github) 
