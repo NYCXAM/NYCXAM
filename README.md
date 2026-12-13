@@ -26,3 +26,9 @@ At **WooshPay**, I worked on Java backend services, a dispute notification syste
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/yaonan-cai/)
+
+## Websites
+
+[Portfolio](https://maxcai.dev/?ref=github)
+[Studyline](https://studyline.maxcai.dev/?ref=github)
+[Steam Review Summarizer](https://steamreviewsummarizer.maxcai.dev/?ref=github)
